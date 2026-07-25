@@ -91,13 +91,13 @@ class _LoginScreenState extends State<LoginScreen> {
                           style: theme.textTheme.headlineMedium?.copyWith(
                             fontWeight: FontWeight.bold,
                           ),
-                          textAlign: Center,
+                          textAlign: TextAlign.center,
                         ),
                         const SizedBox(height: 8),
                         Text(
                           'Secure access to your navigation board',
                           style: theme.textTheme.bodyMedium,
-                          textAlign: Center,
+                          textAlign: TextAlign.center,
                         ),
                         const SizedBox(height: 28),
 
@@ -147,7 +147,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                   style: theme.textTheme.bodyMedium?.copyWith(
                                     fontWeight: FontWeight.bold,
                                   ),
-                                  textAlign: Center,
+                                  textAlign: TextAlign.center,
                                 ),
                                 const SizedBox(height: 16),
                                 CustomInput(
