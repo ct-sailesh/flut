@@ -146,8 +146,6 @@ class _IntroSliderScreenState extends State<IntroSliderScreen> {
               );
             },
           ),
-            
-          ),
 
           // Top Skip button
           Positioned(
