@@ -143,8 +143,9 @@ class _IntroSliderScreenState extends State<IntroSliderScreen> {
                     ),
                   ),
                 ),
-              },
-            ),
+              );
+            },
+          ),
             
           ),
 
